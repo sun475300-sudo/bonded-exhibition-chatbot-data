@@ -28,7 +28,7 @@ chmod +x deploy.sh
 
 # 4. 확인
 ./deploy.sh status
-curl http://localhost/health
+curl http://localhost/api/health
 ```
 
 ## 아키텍처

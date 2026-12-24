@@ -20,7 +20,7 @@ docker-compose up -d
 docker-compose logs -f chatbot
 
 # 헬스체크
-curl http://localhost:8080/health
+curl http://localhost:8080/api/health
 ```
 
 ## 테스트 검증 (배포 전)
@@ -34,7 +34,7 @@ pytest tests/test_chatbot.py tests/test_classifier.py tests/test_policy_engine.p
 
 ## 배포 후 확인
 
-- [ ] `/health` 엔드포인트 응답 200
+- [ ] `/api/health` 엔드포인트 응답 200
 - [ ] `/api/v1/chat` POST 요청 정상 응답
 - [ ] FAQ 검색 동작 확인 ("보세구역이 뭐야?")
 - [ ] Intent 분류 동작 확인

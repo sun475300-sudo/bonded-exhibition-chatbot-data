@@ -105,5 +105,5 @@ jobs:
         run: |
           docker run -d --name test-chatbot -p 8080:8080 bonded-chatbot:test
           sleep 10
-          curl -f http://localhost:8080/health || exit 1
+          curl -f http://localhost:8080/api/health || exit 1
           docker stop test-chatbot
