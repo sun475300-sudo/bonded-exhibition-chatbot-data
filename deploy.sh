@@ -11,7 +11,7 @@ COMPOSE_FILE="docker-compose.yml"
 BACKUP_DIR="./backups"
 LOG_FILE="deploy.log"
 MAX_BACKUPS=10
-HEALTH_URL="http://localhost/health"
+HEALTH_URL="http://localhost/api/health"
 HEALTH_TIMEOUT=60
 
 # 색상 코드

@@ -221,7 +221,7 @@ class BondedExhibitionChatbot:
 
         # 3단계: 벡터 검색 (의미론적 매칭)
         if self.vector_search_enabled:
-            vector_results = self.vector_search.find_best_match(query, category=category, top_k=3)
+            vector_results = self._vector_matches(query, category)
             if vector_results and vector_results[0]["score"] >= self.vector_search.CONFIDENT_THRESHOLD:
                 # 높은 신뢰도 매칭 반환
                 return vector_results[0]["item"]
@@ -232,6 +232,16 @@ class BondedExhibitionChatbot:
                 return None
 
         return None
+
+    def _vector_matches(self, query: str, category: str | None) -> list[dict]:
+        """벡터 검색 상위 3건. 모델은 첫 검색 때 로드되므로 실패도 여기서 처리한다."""
+        try:
+            return self.vector_search.find_best_match(query, category=category, top_k=3)
+        except Exception as e:
+            # shortcut: 재시작 전까지 꺼 둠, 네트워크가 늦게 붙는 환경이면 주기적 재시도로 바꿀 것
+            logger.error(f"Vector search disabled until restart: {e}", exc_info=True)
+            self.vector_search_enabled = False
+            return []
 
     def find_matching_faq_with_llm_fallback(self, query: str, category: str) -> dict | str | None:
         """질문에 매칭되는 FAQ를 찾거나 LLM 폴백으로 답변을 생성한다.
@@ -247,8 +257,7 @@ class BondedExhibitionChatbot:
         # FAQ 매칭 실패 → 벡터 검색으로 관련 FAQ 수집
         faq_context = []
         if self.vector_search_enabled:
-            vector_results = self.vector_search.find_best_match(query, category=None, top_k=3)
-            faq_context = vector_results
+            faq_context = self._vector_matches(query, None)
 
         # LLM 폴백 시도
         if self.llm_enabled and faq_context:
