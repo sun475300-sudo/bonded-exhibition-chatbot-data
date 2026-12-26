@@ -2,9 +2,9 @@
 
 [한국어](README.md) | **English**
 
-> **The current version is [bosebot](https://github.com/sun475300-sudo/bosebot).** Go there to use or change the chatbot. This repository is kept as a record.
+> **The current version is [bonded-exhibition-chatbot](https://github.com/sun475300-sudo/bonded-exhibition-chatbot).** Go there to use or change the chatbot. This repository is kept as a record.
 
-![This repository moved to bosebot](docs/images/moved-en.svg)
+![This repository moved to bonded-exhibition-chatbot](docs/images/moved-en.svg)
 
 ## What did it do?
 

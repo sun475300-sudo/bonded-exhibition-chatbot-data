@@ -2,9 +2,9 @@
 
 **한국어** | [English](README.en.md)
 
-> **새 버전은 [bosebot](https://github.com/sun475300-sudo/bosebot)에 있습니다.** 챗봇을 쓰거나 고치려면 그쪽으로 가 주세요. 이 저장소는 예전 기록을 보려고 남겨 두었습니다.
+> **새 버전은 [bonded-exhibition-chatbot](https://github.com/sun475300-sudo/bonded-exhibition-chatbot)에 있습니다.** 챗봇을 쓰거나 고치려면 그쪽으로 가 주세요. 이 저장소는 예전 기록을 보려고 남겨 두었습니다.
 
-![이 저장소에서 bosebot으로 옮겼습니다](docs/images/moved-ko.svg)
+![이 저장소에서 bonded-exhibition-chatbot으로 옮겼습니다](docs/images/moved-ko.svg)
 
 ## 무엇을 하던 프로그램인가요?
 
