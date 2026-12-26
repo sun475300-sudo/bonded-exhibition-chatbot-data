@@ -1,4 +1,7 @@
 # Claude Code 인수인계 — 2026-12-24
+**2026-12-26 확인:** 아래는 12월 24일 작성 당시 기록입니다. [PR #45](https://github.com/sun475300-sudo/bonded-exhibition-chatbot-data/pull/45)는 main에 병합되었고 현재 열린 PR은 없습니다.
+
+main 병합 커밋의 CI에서 Python 3.10·3.11 테스트와 Docker 빌드는 성공했지만 E2E·통합·성능 작업은 건너뛰었습니다. Node 20 액션 사용 중단 경고가 있습니다.
 
 클라우드 작업 공간에서 하던 일을 개발 PC의 Claude Code가 이어받기 위한 문서다. 끝낸 일은 "이어서 할 일"에서 지우고, 모두 끝나면 이 파일도 지운다.
 
