@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-label="보세전시장에 들어온 외국 물건이 다시 해외로 가거나 국내에서 팔리는 흐름" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',Arial,sans-serif" text-anchor="middle">
+<title>보세전시장에 들어온 외국 물건이 다시 해외로 가거나 국내에서 팔리는 흐름</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker></defs>
+<rect width="960" height="300" fill="#fff"/>
+<rect x="20" y="100" width="150" height="100" rx="14" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/><text x="95.0" y="144.0" font-size="21" font-weight="700" fill="#1f2937">해외</text><text x="95.0" y="171.0" font-size="16" fill="#374151">외국 물건</text>
+<rect x="330" y="85" width="250" height="130" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="455.0" y="131.0" font-size="21" font-weight="700" fill="#1f2937">보세전시장</text><text x="455.0" y="158.0" font-size="16" fill="#374151">세금을 내기 전 상태로</text><text x="455.0" y="185.0" font-size="16" fill="#374151">전시할 수 있는 곳</text>
+<rect x="660" y="25" width="280" height="100" rx="14" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/><text x="800.0" y="69.0" font-size="21" font-weight="700" fill="#1f2937">다시 해외로</text><text x="800.0" y="96.0" font-size="16" fill="#374151">반출신고, 세관 확인</text>
+<rect x="660" y="175" width="280" height="100" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="800.0" y="219.0" font-size="21" font-weight="700" fill="#1f2937">국내 판매</text><text x="800.0" y="246.0" font-size="16" fill="#374151">수입 절차를 마친 뒤 인도</text>
+<path d="M172 150H326" fill="none" stroke="#4b5563" stroke-width="3" marker-end="url(#m)"/><path d="M582 130L656 85" fill="none" stroke="#4b5563" stroke-width="3" marker-end="url(#m)"/><path d="M582 170L656 215" fill="none" stroke="#4b5563" stroke-width="3" marker-end="url(#m)"/>
+<text x="248" y="138" font-size="15" fill="#374151">들여올 때 신고</text>
+</svg>
