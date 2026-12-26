@@ -6,7 +6,6 @@ __pycache__
 .gitignore
 *.md
 !README.md
-!QUICKSTART.md
 tests/
 logs/
 reports/

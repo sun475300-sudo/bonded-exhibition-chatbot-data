@@ -37,6 +37,11 @@ logs/*.db-journal
 logs/policy/*.jsonl
 !logs/.gitkeep
 
+# Test caches and output
+.pytest_cache/
+pytest-cache-files-*/
+test_output.txt
+
 # IDE
 .idea/
 .vscode/
