@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 210" role="img" aria-label="이 저장소에서 bosebot으로 옮겼습니다" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="860" height="210" fill="#fff"/>
+<rect x="20" y="35" width="330" height="140" rx="14" fill="#f1f3f5" stroke="#868e96" stroke-width="2"/>
+<text x="185" y="72" text-anchor="middle" font-size="16" fill="#495057">이전 버전 (이 저장소)</text>
+<text x="185" y="106" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">bonded-exhibition-chatbot-data</text>
+<text x="185" y="142" text-anchor="middle" font-size="16" fill="#495057">질문 50개 · 개발 끝</text>
+<path d="M360 105h128" stroke="#1c7ed6" stroke-width="4"/><path d="M486 94l20 11-20 11z" fill="#1c7ed6"/>
+<text x="430" y="88" text-anchor="middle" font-size="15" fill="#1864ab">옮김</text>
+<rect x="515" y="35" width="325" height="140" rx="14" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+<text x="677" y="72" text-anchor="middle" font-size="16" fill="#1864ab">현재 버전</text>
+<text x="677" y="106" text-anchor="middle" font-size="20" font-weight="700" fill="#212529">bosebot</text>
+<text x="677" y="142" text-anchor="middle" font-size="16" fill="#1864ab">질문 55개 · 여기서 개발</text>
+</svg>
