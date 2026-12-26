@@ -4,6 +4,7 @@ import os
 import sys
 import tempfile
 import time
+from types import SimpleNamespace
 
 import pytest
 
@@ -297,7 +298,9 @@ class TestFallback:
 
 
 class TestCircuitBreakerIntegration:
-    def test_circuit_breaker_decorator(self, recovery):
+    def test_circuit_breaker_decorator(self, recovery, monkeypatch):
+        clock = [100.0]
+        monkeypatch.setattr("src.error_recovery.time", SimpleNamespace(time=lambda: clock[0]))
         call_count = {"n": 0}
 
         @recovery.with_circuit_breaker(failure_threshold=2, reset_timeout=0.1)
@@ -311,8 +314,14 @@ class TestCircuitBreakerIntegration:
 
         with pytest.raises(CircuitBreakerOpenError):
             fragile()
+        assert call_count["n"] == 2
+        clock[0] += 1.0
+        with pytest.raises(ValueError):
+            fragile()
+        assert call_count["n"] == 3
 
-    def test_circuit_breaker_wrapper(self, recovery):
+    def test_circuit_breaker_wrapper(self, recovery, monkeypatch):
+        monkeypatch.setattr("src.error_recovery.time", SimpleNamespace(time=lambda: 100.0))
         def fragile():
             raise ValueError("fail")
 
